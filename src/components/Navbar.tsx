@@ -41,7 +41,7 @@ const Navbar = () => {
       >
         <div className="container mx-auto px-4 flex justify-between items-center">
           <a href="#" className="text-2xl font-bold tracking-tighter text-white">
-            R<span className="text-blue-500">K</span>.
+            A<span className="text-blue-500">KG</span>.
           </a>
           
           {/* Desktop Menu */}

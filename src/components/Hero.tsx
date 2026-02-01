@@ -72,7 +72,7 @@ const Hero = () => {
             transition={{ duration: 1.5, ease: "circOut" }}
             className="text-[12vw] md:text-[10rem] font-bold leading-none tracking-tighter text-white select-none"
           >
-            Rahul
+            Aayush
           </motion.h1>
           <motion.h1 
             initial={{ opacity: 0, letterSpacing: "1em", filter: "blur(20px)" }}
@@ -80,7 +80,7 @@ const Hero = () => {
             transition={{ duration: 1.5, delay: 0.2, ease: "circOut" }}
             className="text-[12vw] md:text-[10rem] font-bold leading-none tracking-tighter text-zinc-500 select-none"
           >
-            Kumar<span className="text-blue-500">.</span>
+            Kumar Gupta<span className="text-blue-500">.</span>
           </motion.h1>
         </motion.div>
 
@@ -115,9 +115,9 @@ const Hero = () => {
 
           {/* Minimal Social Links */}
           <div className="flex gap-8 mt-4">
-            <SocialLink href="https://github.com/rahulrj1" icon={<Github className="w-5 h-5" />} />
-            <SocialLink href="https://linkedin.com/in/rahul-rj" icon={<Linkedin className="w-5 h-5" />} />
-            <SocialLink href="mailto:rahuljas2050@gmail.com" icon={<Mail className="w-5 h-5" />} />
+            <SocialLink href="https://github.com/Aayushgupta24?tab=repositories" icon={<Github className="w-5 h-5" />} />
+            <SocialLink href="https://www.linkedin.com/in/aayush-kumar-gupta-7a6466214/" icon={<Linkedin className="w-5 h-5" />} />
+            <SocialLink href="mailto:aayushkgupta122@gmail.com" icon={<Mail className="w-5 h-5" />} />
           </div>
         </motion.div>
       </div>
@@ -164,11 +164,11 @@ const SocialLink = ({ href, icon }: { href: string, icon: any }) => (
 
 const techStack = [
   { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
-  { name: "Spring Boot", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" },
-  { name: "Go", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" },
+  { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" },
+  { name: "", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" },
   { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
   { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
-  { name: "Kubernetes", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" },
+  { name: "", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" },
   { name: "Redis", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" },
   { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" },
   { name: "MongoDB", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" },

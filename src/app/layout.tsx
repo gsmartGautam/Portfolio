@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rahul Kumar | Backend Developer",
-  description: "Portfolio of Rahul Kumar, a Backend Software Engineer specializing in scalable systems, microservices, and AI integration.",
+  title: "Aayush Kumar Gupta | Backend Engineer",
+  description: "Portfolio of Aayush Kumar Gupta, a Backend Software Engineer specializing in scalable systems, microservices, and AI integration.",
   icons: {
     icon: [
       {

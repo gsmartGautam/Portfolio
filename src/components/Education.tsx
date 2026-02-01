@@ -30,7 +30,7 @@ const Education = () => {
                 </div>
                 <div>
                   <a 
-                    href="https://www.iiti.ac.in/"
+                    href="https://www.nitjsr.ac.in/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group/link flex items-center gap-2 text-2xl font-bold text-white mb-2 hover:text-purple-400 transition-colors"
@@ -40,7 +40,7 @@ const Education = () => {
                   </a>
                   <p className="text-lg text-gray-400 mb-2">{education.degree}</p>
                   <div className="flex items-center gap-2 text-sm text-gray-500">
-                    <MapPin className="w-4 h-4" /> Indore, India
+                    <MapPin className="w-4 h-4" /> Jamshedpur, India
                   </div>
                 </div>
               </div>

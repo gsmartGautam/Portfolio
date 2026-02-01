@@ -1,4 +1,4 @@
-# Rahul Kumar - Backend Developer & AI Engineer
+# Aayush Kumar Gupta - Backend Developer & AI Engineer
 
 <img width="1470" height="799" alt="Screenshot 2026-01-31 at 4 25 48 AM" src="https://github.com/user-attachments/assets/cd637f35-961c-4f4a-ac4d-4f1217fff74f" />
 
@@ -39,7 +39,7 @@ src/
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/rahulrj1/personal-portfolio.git
+    git clone 
     cd personal-portfolio
     ```
 
@@ -89,4 +89,4 @@ This portfolio is static-export compatible and can be hosted freely on GitHub Pa
 
 ---
 
-**© 2026 Rahul Kumar.** _Backend Developer / System Designer / AI Engineer._
+**© 2026 Aayush Kumar Gupta** _Backend Developer / System Designer / AI Engineer._
