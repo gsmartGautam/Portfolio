@@ -2,6 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { Github, Linkedin, Mail, ArrowRight } from 'lucide-react';
+import { contactInfo } from '@/data/resume';
 
 const Hero = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -72,7 +73,7 @@ const Hero = () => {
             transition={{ duration: 1.5, ease: "circOut" }}
             className="text-[12vw] md:text-[10rem] font-bold leading-none tracking-tighter text-white select-none"
           >
-            Aayush
+            Gautam
           </motion.h1>
           <motion.h1 
             initial={{ opacity: 0, letterSpacing: "1em", filter: "blur(20px)" }}
@@ -80,7 +81,7 @@ const Hero = () => {
             transition={{ duration: 1.5, delay: 0.2, ease: "circOut" }}
             className="text-[12vw] md:text-[10rem] font-bold leading-none tracking-tighter text-zinc-500 select-none"
           >
-            Kumar Gupta<span className="text-blue-500">.</span>
+            Rana<span className="text-blue-500">.</span>
           </motion.h1>
         </motion.div>
 
@@ -93,7 +94,7 @@ const Hero = () => {
         >
           <div className="hidden md:block h-px w-12 bg-zinc-700"></div>
           <p className="font-mono text-sm md:text-base text-zinc-400 tracking-[0.15em] uppercase text-center">
-            Backend Developer <span className="text-zinc-600 px-2">/</span> System Designer <span className="text-zinc-600 px-2">/</span> AI Engineer
+            Software Engineer <span className="text-zinc-600 px-2">/</span> Backend Developer <span className="text-zinc-600 px-2">/</span> System Designer
           </p>
           <div className="hidden md:block h-px w-12 bg-zinc-700"></div>
         </motion.div>
@@ -115,9 +116,9 @@ const Hero = () => {
 
           {/* Minimal Social Links */}
           <div className="flex gap-8 mt-4">
-            <SocialLink href="https://github.com/Aayushgupta24?tab=repositories" icon={<Github className="w-5 h-5" />} />
-            <SocialLink href="https://www.linkedin.com/in/aayush-kumar-gupta-7a6466214/" icon={<Linkedin className="w-5 h-5" />} />
-            <SocialLink href="mailto:aayushkgupta122@gmail.com" icon={<Mail className="w-5 h-5" />} />
+            <SocialLink href={contactInfo.github} icon={<Github className="w-5 h-5" />} />
+            <SocialLink href={contactInfo.linkedin} icon={<Linkedin className="w-5 h-5" />} />
+            <SocialLink href={`mailto:${contactInfo.email}`} icon={<Mail className="w-5 h-5" />} />
           </div>
         </motion.div>
       </div>

@@ -13,12 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Aayush Kumar Gupta | Backend Engineer",
-  description: "Portfolio of Aayush Kumar Gupta, a Backend Software Engineer specializing in scalable systems, microservices, and AI integration.",
+  title: "Gautam Rana | Software Engineer",
+  description: "Portfolio of Gautam Rana, a Software Engineer building scalable backend services, REST APIs, and reliable distributed systems.",
   icons: {
     icon: [
       {
-        url: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23000000'/><text x='50' y='55' font-family='Arial, sans-serif' font-weight='bold' font-size='45' text-anchor='middle' dominant-baseline='central'><tspan fill='%23ffffff'>R</tspan><tspan fill='%233B82F6'>K</tspan><tspan fill='%23ffffff'>.</tspan></text></svg>",
+        url: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23000000'/><text x='50' y='55' font-family='Arial, sans-serif' font-weight='bold' font-size='45' text-anchor='middle' dominant-baseline='central'><tspan fill='%23ffffff'>G</tspan><tspan fill='%233B82F6'>R</tspan><tspan fill='%23ffffff'>.</tspan></text></svg>",
         type: "image/svg+xml",
       }
     ]

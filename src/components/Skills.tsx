@@ -58,7 +58,7 @@ const Skills = () => {
           </p>
         </motion.div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 md:auto-rows-fr gap-6 max-w-7xl mx-auto">
           {Object.entries(skills).map(([category, items], index) => {
             const config = categoryConfig[category] || { icon: Code2, color: "text-gray-400", gradient: "from-gray-500/20 to-gray-500/5" };
             const Icon = config.icon;
@@ -71,7 +71,7 @@ const Skills = () => {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
                 className={`
-                  group relative p-8 rounded-3xl border border-white/5 bg-zinc-900/50 backdrop-blur-sm overflow-hidden
+                  group relative h-full min-h-[260px] p-8 rounded-3xl border border-white/5 bg-zinc-900/50 backdrop-blur-sm overflow-hidden
                   ${category === "Backend & Systems" ? "lg:col-span-2 lg:row-span-1" : ""}
                 `}
               >
@@ -88,7 +88,7 @@ const Skills = () => {
                     </h3>
                   </div>
                   
-                  <div className="flex flex-wrap gap-2 mt-auto">
+                  <div className="flex flex-wrap gap-2">
                     {items.map((skill, i) => (
                       <motion.span 
                         key={i}
